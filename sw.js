@@ -1,5 +1,5 @@
 /* Photo Show：オフライン用キャッシュ。内容を更新したら VERSION を変える */
-const VERSION = "photoshow-v2";
+const VERSION = "photoshow-v3";
 const FILES = ["./", "./index.html", "./manifest.webmanifest",
   "./icons/apple-touch-icon.png", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png"];
 
