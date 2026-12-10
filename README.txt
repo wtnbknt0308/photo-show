@@ -14,7 +14,7 @@ Photo Show（iPad 用）セットアップ手順
 (2) 「Add file」→「Upload files」
 (3) この photo-show フォルダをフォルダごとドラッグして「Commit changes」
 (4) 1〜2分待つと、次のアドレスで開けるようになる
-      https://wtnbknt0308.github.io/tank-english-lab/photo-show/
+      https://wtnbknt0308.github.io/photo-show/
    ※ GitHub Pages は学校の iFilter でブロックされるため、
      この作業と次の 2 は、家など学校の外のネットワークで行う。
 
@@ -44,7 +44,7 @@ Photo Show（iPad 用）セットアップ手順
 4. アプリを新しい版に入れ替えるとき
 -------------------------------------
 (1) 新しい index.html を同じ場所に上書きアップロードする
-(2) sw.js の 2 行目 VERSION = "photoshow-v4" の数字を v2, v3… と上げてアップロード
+(2) sw.js の 2 行目 VERSION = "photoshow-v5" の数字を v2, v3… と上げてアップロード
 (3) iPad を学校の外のネットワークにつないだ状態でアプリを2回起動すると、新しい版になる
    （写真や英文のデータはそのまま残る）
 
